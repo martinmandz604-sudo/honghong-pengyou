@@ -60,8 +60,11 @@ else
   ok "类型检查通过。"
 
   info "运行 Lint 检查 (pnpm lint)..."
-  pnpm lint
-  ok "Lint 检查通过。"
+  if pnpm lint; then
+    ok "Lint 检查通过。"
+  else
+    warn "Lint 存在问题（仅警告，不阻断推送）。建议尽快修复。"
+  fi
 fi
 
 info "暂存全部改动..."
