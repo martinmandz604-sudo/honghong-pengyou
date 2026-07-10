@@ -54,7 +54,7 @@ export default function StartScreen() {
           <div className="flex items-center justify-between mb-2">
             <div className="flex items-center gap-2">
               <Heart className="h-6 w-6 fill-rose-400 text-rose-400" />
-              <h1 className="text-2xl font-bold text-gray-800">哄哄模拟器</h1>
+              <h1 className="text-2xl font-bold text-purple-600">哄哄模拟器</h1>
             </div>
             {authLoading ? (
               <div className="w-16 h-8 bg-white/50 rounded-full animate-pulse" />
